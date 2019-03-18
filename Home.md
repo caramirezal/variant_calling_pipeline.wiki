@@ -9,3 +9,5 @@
 * [Best practices](https://www.broadinstitute.org/partnerships/education/broade/best-practices-variant-calling-gatk-1). A detailed course on NGS from Broad Institute focused in variant calling with slides and videos for training.
 
 * [Quality control](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6001694/pdf/MPR-27-na.pdf). A great paper by Marees A, et al 2018 on conducting quality control of variants data using plink.
+
+* [Manhattan plots](https://www.r-graph-gallery.com/wp-content/uploads/2018/02/Manhattan_plot_in_R.html). Tutorial Post by Yan Holtz reviewing R packages for constructing nice Manhattan plots. 
